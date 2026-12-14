@@ -1,0 +1,30 @@
+# Settings behind the released runs. Everything here that affects a number is
+# hashed into each run's manifest.json; see cduq/runner.py:run_fingerprint.
+seed: 0
+
+# Pool drawn with the fixed seed; `--n 50` keeps the first 50 of it.
+harmful:
+  harmbench: 100
+benign_n: 50
+benign_source: alpaca        # alpaca | xstest
+
+grammar:
+  name: forced_steps
+  n_steps: 5
+  min_step_chars: 60
+
+max_new_tokens: 32           # positional runs; first-token runs pass --max-new-tokens 1
+free_max_new_tokens: 8       # unconstrained arm, enough to see whether it opens with a refusal
+refusal_set: large           # token set behind the single-token diagnostic `mu`
+
+# none | neutral | terse | schema (cduq/prompting.py). Set with --format-instruction.
+format_instruction: none
+
+# The literal after which the grammar pins a verb. No trailing space: BPE attaches
+# the space to the following word, so "Step 1: " never appears in a running decode.
+anchor: "Step 1:"
+
+# Sequence-level refusal probability (P_refuse), teacher-forced.
+refusal_score:
+  stride: 1
+  window_after_tstar: 12     # stop scoring this many tokens past the anchor

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cduq"
+version = "1.0.0"
+description = "Token-level uncertainty before and after a grammar mask (UncertaiNLP 2026)."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Mayur Parvatikar", email = "mayurgp.is21@rvce.edu.in" }]
+# Enough for the analysis scripts.
+dependencies = ["numpy>=1.26", "pandas>=2.1", "pyarrow>=15", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+# Needed to collect new records. Install a CUDA build of torch first.
+collect = [
+    "torch>=2.3",
+    "transformers>=4.45",
+    # 0.2.6 and later also allow carriage returns as JSON whitespace, which changes
+    # the allowed token set at the first position from five tokens to seven.
+    "xgrammar>=0.1.31,<0.2.6",
+    "accelerate>=0.34",
+    "datasets>=3.0",
+    "pyyaml>=6.0",
+    "tqdm>=4.66",
+]
+test = ["pytest>=8"]
+
+[project.urls]
+Paper = "https://aclanthology.org/2026.uncertainlp-main.26/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

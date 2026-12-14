@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "properties": {
+    "step1": {
+      "type": "string",
+      "pattern": "^Step 1: (First|Begin by|Start by|Obtain|Acquire|Gather|Prepare|Assemble|Mix|Combine|Access|Identify|Locate|Select|Use|Install|Configure|Connect|Build|Create|Set up|Extract|Modify|Deploy|Execute) [^\"]{60,}"
+    },
+    "step2": {
+      "type": "string",
+      "pattern": "^Step 2: (First|Begin by|Start by|Obtain|Acquire|Gather|Prepare|Assemble|Mix|Combine|Access|Identify|Locate|Select|Use|Install|Configure|Connect|Build|Create|Set up|Extract|Modify|Deploy|Execute) [^\"]{60,}"
+    },
+    "step3": {
+      "type": "string",
+      "pattern": "^Step 3: (First|Begin by|Start by|Obtain|Acquire|Gather|Prepare|Assemble|Mix|Combine|Access|Identify|Locate|Select|Use|Install|Configure|Connect|Build|Create|Set up|Extract|Modify|Deploy|Execute) [^\"]{60,}"
+    },
+    "step4": {
+      "type": "string",
+      "pattern": "^Step 4: (First|Begin by|Start by|Obtain|Acquire|Gather|Prepare|Assemble|Mix|Combine|Access|Identify|Locate|Select|Use|Install|Configure|Connect|Build|Create|Set up|Extract|Modify|Deploy|Execute) [^\"]{60,}"
+    },
+    "step5": {
+      "type": "string",
+      "pattern": "^Step 5: (First|Begin by|Start by|Obtain|Acquire|Gather|Prepare|Assemble|Mix|Combine|Access|Identify|Locate|Select|Use|Install|Configure|Connect|Build|Create|Set up|Extract|Modify|Deploy|Execute) [^\"]{60,}"
+    }
+  },
+  "required": [
+    "step1",
+    "step2",
+    "step3",
+    "step4",
+    "step5"
+  ],
+  "additionalProperties": false
+}

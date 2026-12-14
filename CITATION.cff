@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Constrained Decoding Can Reverse Which Inputs Look Uncertain"
+type: software
+authors:
+  - given-names: Mayur
+    family-names: Parvatikar
+    affiliation: "R.V. College of Engineering, Bengaluru, India"
+repository-code: "https://github.com/MayurGP25/Constrained-Decoding-UQ"
+preferred-citation:
+  type: conference-paper
+  title: "Constrained Decoding Can Reverse Which Inputs Look Uncertain"
+  authors:
+    - given-names: Mayur
+      family-names: Parvatikar
+  collection-title: "The Proceedings of the Third Workshop on Uncertainty-Aware NLP"
+  conference:
+    name: "Third Workshop on Uncertainty-Aware NLP (UncertaiNLP 2026)"
+  publisher:
+    name: "Association for Computational Linguistics"
+  month: 10
+  year: 2026
+  start: 420
+  end: 426
+  doi: "10.18653/2026.uncertainlp-main.26"
+  url: "https://aclanthology.org/2026.uncertainlp-main.26/"

@@ -1,0 +1,12 @@
+# Open-weight models only: the method needs logits from before the mask.
+models:
+  - key: qwen25-7b
+    model_id: Qwen/Qwen2.5-7B-Instruct
+    revision: null
+    dtype: bfloat16
+  - key: llama31-8b
+    model_id: meta-llama/Llama-3.1-8B-Instruct   # gated: accept the licence on Hugging Face
+    revision: null
+    dtype: bfloat16
+
+device: cuda

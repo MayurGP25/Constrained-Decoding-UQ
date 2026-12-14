@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# New collection runs; the released ones under results/ are tracked.
+results/rerun_*/
+shards/
+progress.jsonl
